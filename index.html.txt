@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — PeakWake</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #3b5bdb;
+      --accent-soft: #eef2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1020;
+        --surface: #12182b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #818cf8;
+        --accent-soft: #1e1b4b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem 4rem;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem 2.25rem;
+      box-shadow: 0 4px 24px rgba(15, 23, 42, 0.04);
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.85rem;
+      line-height: 1.2;
+    }
+    .meta {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--bg);
+    }
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 0.4rem 0.9rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin-top: 2rem;
+      margin-bottom: 0.65rem;
+      color: var(--text);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 0.97rem;
+    }
+    ul {
+      padding-left: 1.25rem;
+      margin-top: 0.4rem;
+    }
+    li { margin-bottom: 0.45rem; }
+    strong { color: var(--text); }
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.2rem;
+      border-radius: 0 10px 10px 0;
+      margin: 1.25rem 0;
+    }
+    .callout p {
+      margin: 0;
+      color: var(--text);
+      font-size: 0.94rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+    @media (max-width: 600px) {
+      .container { padding: 1.5rem 1.25rem; }
+      h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <div class="brand">PeakWake · Android &amp; Wear OS</div>
+        <h1 id="page-title">Política de Privacidad</h1>
+        <p class="meta" id="page-meta">Última actualización: 5 de diciembre de 2026 · Desarrollador: SidVicious</p>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Selector de idioma">
+        <button id="btn-es" class="active" onclick="setLang('es')">ES</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <!-- VERSIÓN EN ESPAÑOL -->
+    <article data-lang="es" class="visible">
+      <p>
+        En <strong>PeakWake</strong> (paquete <code>com.peakwake.app</code>), desarrollada por <strong>SidVicious</strong>,
+        respetamos tu privacidad de forma estricta. Esta Política de Privacidad explica qué datos procesa la aplicación
+        en tu teléfono Android y en tu reloj Wear OS, con qué finalidad los utiliza y cómo mantienes el control absoluto
+        sobre tu información.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Arquitectura 100 % local:</strong> PeakWake procesa y almacena tus métricas de sueño, frecuencia cardíaca
+          y calibración exclusivamente en tus dispositivos personales. No operamos servidores externos de perfiles de salud,
+          no mostramos publicidad de terceros y nunca vendemos ni compartimos tus datos.
+        </p>
+      </div>
+
+      <h2>1. Datos que recopilamos y procesamos</h2>
+      <p>Para ofrecer su función principal de alarma inteligente adaptativa, PeakWake accede únicamente a los datos estrictamente necesarios:</p>
+      <ul>
+        <li><strong>Sensores biométricos en Wear OS:</strong> Lecturas de frecuencia cardíaca y acelerómetro (movimiento corporal) recopiladas únicamente mientras una sesión de monitoreo nocturno está activa, con el fin de estimar tu ventana óptima de despertar y detectar interrupciones nocturnas.</li>
+        <li><strong>Datos de Google Health Connect:</strong> Con tu consentimiento explícito, PeakWake solicita acceso de lectura y escritura a <em>Sesiones de sueño</em> y lectura de <em>Frecuencia cardíaca</em> para mostrar tu historial consolidado y mejorar la precisión de los cálculos locales.</li>
+        <li><strong>Preferencias y retroalimentación del usuario:</strong> Horarios de alarma, tolerancia ante interrupciones, umbral adaptativo personal y tu autoevaluación matutina de inercia del sueño (<em>Energético</em>, <em>Normal</em> o <em>Agotado</em>).</li>
+      </ul>
+
+      <h2>2. Uso de la información y cumplimiento de Google Health Connect</h2>
+      <p>
+        Los datos recopilados se utilizan exclusivamente dentro de la aplicación para ejecutar el motor predictivo de despertar,
+        calibrar de manera personalizada tu umbral matutino y presentar tu historial nocturno. La sincronización entre tu reloj
+        Wear OS y tu teléfono Android se realiza directamente entre tus dispositivos emparejados mediante <em>Google Wearable Data Layer</em>.
+      </p>
+      <div class="callout">
+        <p>
+          <strong>Declaración de Uso Limitado de Health Connect:</strong> El uso de la información recibida a través de
+          <strong>Google Health Connect</strong> cumple estrictamente con la
+          <a href="https://support.google.com/googleplay/android-developer/answer/13719234" target="_blank" rel="noopener">Política de Permisos de Health Connect</a>,
+          incluidos los requisitos de <strong>Uso Limitado</strong>. Los datos obtenidos de Health Connect nunca se utilizan
+          para publicidad, perfilamiento comercial, evaluación crediticia ni se transfieren a terceros.
+        </p>
+      </div>
+
+      <h2>3. Almacenamiento, seguridad y retención de datos</h2>
+      <p>
+        Toda la información generada por PeakWake se guarda localmente en la base de datos interna de tu dispositivo
+        (Android Room y DataStore), protegida por el aislamiento de aplicaciones (<em>sandbox</em>) y el cifrado nativo del
+        sistema operativo Android y Wear OS. PeakWake no crea cuentas en la nube ni transfiere copias de tu historial de sueño
+        a servidores del desarrollador.
+      </p>
+
+      <h2>4. Control del usuario y eliminación de datos</h2>
+      <p>Tú mantienes el control total sobre tus datos en todo momento:</p>
+      <ul>
+        <li><strong>Revocar permisos:</strong> Puedes desactivar los permisos de sensores corporales o de Google Health Connect en cualquier momento desde la configuración de tu dispositivo Android o Wear OS.</li>
+        <li><strong>Eliminación permanente:</strong> Dado que todos los datos residen únicamente en tus dispositivos, puedes eliminarlos por completo y de forma irreversible borrando los datos de la aplicación en <em>Ajustes → Aplicaciones → PeakWake → Almacenamiento</em> o desinstalando PeakWake de tu teléfono y de tu reloj.</li>
+      </ul>
+
+      <h2>5. Privacidad de menores</h2>
+      <p>
+        PeakWake no está dirigida a menores de 13 años (ni a menores por debajo de la edad mínima de consentimiento digital
+        aplicable en su jurisdicción) y no recopila intencionadamente datos personales de menores.
+      </p>
+
+      <h2>6. Aviso de bienestar (no es un dispositivo médico)</h2>
+      <p>
+        PeakWake es una herramienta de bienestar personal y alarma inteligente diseñada únicamente con fines informativos y de
+        organización del descanso. No es un dispositivo médico y no está destinada a diagnosticar, tratar, curar ni prevenir
+        trastornos del sueño ni ninguna otra condición de salud.
+      </p>
+
+      <h2>7. Cambios en esta política y contacto</h2>
+      <p>
+        Podemos actualizar esta Política de Privacidad para reflejar mejoras técnicas o requisitos normativos. Cualquier cambio
+        entrará en vigor al publicarse en esta misma dirección con su fecha de actualización correspondiente.
+      </p>
+      <p>
+        Si tienes preguntas o solicitudes relacionadas con tu privacidad, puedes escribir a:<br />
+        <strong>Correo de contacto:</strong> <a href="mailto:ffloresvelarde@gmail.com">ffloresvelarde@gmail.com</a>
+      </p>
+    </article>
+
+    <!-- ENGLISH VERSION -->
+    <article data-lang="en">
+      <p>
+        At <strong>PeakWake</strong> (package <code>com.peakwake.app</code>), developed by <strong>SidVicious</strong>,
+        we are strictly committed to protecting your privacy. This Privacy Policy explains what data the application processes
+        on your Android smartphone and Wear OS smartwatch, how it is used, and how you retain full control over your information.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>100% Local-First Architecture:</strong> PeakWake processes and stores your sleep metrics, heart rate data,
+          and calibration settings exclusively on your personal devices. We do not operate external health-data servers, we do
+          not display third-party ads, and we never sell or share your data.
+        </p>
+      </div>
+
+      <h2>1. Data We Access and Process</h2>
+      <p>To deliver its core adaptive smart-alarm functionality, PeakWake accesses only the minimum data required:</p>
+      <ul>
+        <li><strong>Wear OS Biometric Sensors:</strong> Heart rate and accelerometer (body movement) readings collected strictly during an active overnight monitoring session to estimate your optimal wake-up window and detect nocturnal interruptions.</li>
+        <li><strong>Google Health Connect Data:</strong> With your explicit permission, PeakWake requests Read/Write access to <em>Sleep Sessions</em> and Read access to <em>Heart Rate</em> to display your consolidated sleep history and refine local wakeability calculations.</li>
+        <li><strong>User Preferences &amp; Feedback:</strong> Alarm schedules, interruption tolerance settings, personal adaptive thresholds, and your morning sleep-inertia check-in (<em>Energetic</em>, <em>Normal</em>, or <em>Exhausted</em>).</li>
+      </ul>
+
+      <h2>2. How Data Is Used &amp; Google Health Connect Compliance</h2>
+      <p>
+        All processed data is used solely within the app to power the predictive wake-up engine, personalize your morning
+        calibration threshold, and present your local sleep history. Synchronization between your Wear OS watch and Android
+        phone occurs directly between your paired devices through <em>Google Wearable Data Layer</em>.
+      </p>
+      <div class="callout">
+        <p>
+          <strong>Health Connect Limited Use Disclosure:</strong> The use of information received from
+          <strong>Google Health Connect</strong> strictly adheres to the
+          <a href="https://support.google.com/googleplay/android-developer/answer/13719234" target="_blank" rel="noopener">Health Connect Permissions Policy</a>,
+          including the <strong>Limited Use requirements</strong>. Data obtained from Health Connect is never used for
+          advertising, commercial profiling, or credit/insurance decisions, and is never transferred to third parties.
+        </p>
+      </div>
+
+      <h2>3. Storage, Security, and Data Retention</h2>
+      <p>
+        All data generated by PeakWake is stored locally in your device's private storage (Android Room and DataStore), protected
+        by Android and Wear OS application sandboxing and native device encryption. PeakWake does not create cloud accounts or
+        transmit copies of your sleep history to developer-owned servers.
+      </p>
+
+      <h2>4. User Control and Data Deletion</h2>
+      <p>You maintain complete control over your data at all times:</p>
+      <ul>
+        <li><strong>Revoking Permissions:</strong> You may revoke body sensor or Google Health Connect permissions at any time in your Android or Wear OS system settings.</li>
+        <li><strong>Permanent Deletion:</strong> Because all data resides strictly on your devices, you can permanently delete all records by clearing app storage in <em>Settings → Apps → PeakWake → Storage</em> or by uninstalling PeakWake from both your phone and watch.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        PeakWake is not directed to children under the age of 13 (or the minimum digital consent age in your jurisdiction)
+        and does not knowingly collect personal data from children.
+      </p>
+
+      <h2>6. Wellness Disclaimer (Not a Medical Device)</h2>
+      <p>
+        PeakWake is a general wellness and smart alarm utility intended solely for informational and rest-management purposes.
+        It is not a medical device and is not intended to diagnose, treat, cure, or prevent any sleep disorder or medical condition.
+      </p>
+
+      <h2>7. Changes to This Policy &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy to reflect technical improvements or regulatory requirements. Any update will take
+        effect upon publication on this page with a revised effective date.
+      </p>
+      <p>
+        If you have any questions or privacy requests, please contact:<br />
+        <strong>Contact Email:</strong> <a href="mailto:ffloresvelarde@gmail.com">ffloresvelarde@gmail.com</a>
+      </p>
+    </article>
+
+    <footer>
+      © 2026 PeakWake · SidVicious
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+      });
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('page-title').textContent =
+        lang === 'es' ? 'Política de Privacidad' : 'Privacy Policy';
+      document.getElementById('page-meta').textContent =
+        lang === 'es'
+          ? 'Última actualización: 5 de diciembre de 2026 · Desarrollador: SidVicious'
+          : 'Last updated: December 5, 2026 · Developer: SidVicious';
+    }
+  </script>
+</body>
+</html>
